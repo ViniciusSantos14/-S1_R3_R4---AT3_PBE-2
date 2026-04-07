@@ -1,0 +1,266 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: aula-demo-02
+meta:
+  id: wrk_a17b9fc7164240828002a3cdb74ac46a
+  created: 1774963921233
+  modified: 1774963921233
+  description: ""
+collection:
+  - name: Produto
+    meta:
+      id: fld_26899fe97f62443fbfeadaa78e4caa37
+      created: 1774972167532
+      modified: 1774975180533
+      sortKey: -1774972167533
+      description: ""
+    children:
+      - url: http://localhost:8000/produtos/selecionar
+        name: listar produto
+        meta:
+          id: req_1210a462175442be85044acc445d17cf
+          created: 1774975133932
+          modified: 1774981892896
+          isPrivate: false
+          description: ""
+          sortKey: -1774975142681
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/produtos/criar
+        name: criar produto
+        meta:
+          id: req_15e75ebe07ab4585bdee11ec6d7cc65d
+          created: 1774975187130
+          modified: 1774982317424
+          isPrivate: false
+          description: ""
+          sortKey: -1774975187130
+        method: POST
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: idCategoria
+              value: "3"
+              description: ""
+              disabled: false
+              multiline: false
+              type: text
+            - name: nome
+              value: Camisa Nike
+              description: ""
+              disabled: false
+            - name: valor
+              value: "75.99"
+              description: ""
+              disabled: false
+            - name: vinculoImg
+              value: ""
+              description: ""
+              disabled: false
+              multiline: false
+              fileName: C:\Users\49196720808\Downloads\images (8).jpg
+              type: file
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/produtos/atualizar/3
+        name: atualizar produto
+        meta:
+          id: req_284c17fecdb14ef2803a5d6327970923
+          created: 1774978733932
+          modified: 1774982675685
+          isPrivate: false
+          description: ""
+          sortKey: -1774975187230
+        method: PUT
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8000/produtos/deletar/2
+        name: deletar produto
+        meta:
+          id: req_b06633964a6a4a38bdcbddce71d6f47e
+          created: 1774978754787
+          modified: 1774982460700
+          isPrivate: false
+          description: ""
+          sortKey: -1774975187330
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Categoria
+    meta:
+      id: fld_f15b8072f9b344748dbb3e86d81bd3cf
+      created: 1774972180502
+      modified: 1774972221306
+      sortKey: -1774972180502
+      description: ""
+    children:
+      - url: localhost:8000/categorias/atualizar/?id=2
+        name: atualizar categoria
+        meta:
+          id: req_b4bc9938eada44ca87376ff60d6f823b
+          created: 1774963932427
+          modified: 1774972216921
+          isPrivate: false
+          description: ""
+          sortKey: -1774972189627
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            		"nome": "xiaomi redmi",
+            		"descricao": "azul marinho"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/categorias/criar
+        name: criar categoria
+        meta:
+          id: req_ac9aa3d1c765477192a6a0e29ecf1727
+          created: 1774964153202
+          modified: 1774972209144
+          isPrivate: false
+          description: ""
+          sortKey: -1774972189527
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome":"iphone",
+            	"descricao":"Preto e branco 1tb camera 4k"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/categorias/deletar/1
+        name: deletar categoria
+        meta:
+          id: req_95f2df73e55749ce93769865af9e4d4b
+          created: 1774964882548
+          modified: 1774972204448
+          isPrivate: false
+          description: ""
+          sortKey: -1774972189427
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/categorias/selecionar
+        name: listar categoria
+        meta:
+          id: req_ee8b1f1a0ee0477c8fb8a4e7af19ad72
+          created: 1774964893013
+          modified: 1774972189336
+          isPrivate: false
+          description: ""
+          sortKey: -1774972189327
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_dcc430b3548f842c0de7d3edfd8dd3d89bc599ca
+    created: 1774963921275
+    modified: 1774963921275
+environments:
+  name: Base Environment
+  meta:
+    id: env_dcc430b3548f842c0de7d3edfd8dd3d89bc599ca
+    created: 1774963921268
+    modified: 1774963921268
+    isPrivate: false
