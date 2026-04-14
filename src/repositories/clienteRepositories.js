@@ -58,15 +58,14 @@ const clienteRepository = {
 
     selecionar: async () => {
         const sqlSel = `
-            SELECT 
-                c.id, c.nome, c.cpf, c.dataCad,
-                t.telefone,
-                e.cep, e.UF, e.cidade, e.bairro, e.logradouro, e.numero, e.complemento
-            FROM clientes c
-            LEFT JOIN telefones t ON t.idCliente = c.id
-            LEFT JOIN enderecos e ON e.idCliente = c.id
+        SELECT 
+             *
+        FROM clientes AS c
+        INNER JOIN enderecos AS e
+	        ON c.id= e.idCliente
+        INNER JOIN telefones AS t 
+	        ON c.id = t.idCliente
         `;
-
         const [rowsSel] = await connection.execute(sqlSel);
         return rowsSel;
     }

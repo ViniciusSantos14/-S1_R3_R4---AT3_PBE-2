@@ -7,6 +7,7 @@ const clienteController = {
         try {
             const { nome, cpf, telefone, cep, numero, complemento } = req.body;
 
+
             const respApi = await axios.get(`https://viacep.com.br/ws/${cep}/json/`);
             if (respApi.data.erro) {
                 throw new Error("Erro ao buscar CEP");
