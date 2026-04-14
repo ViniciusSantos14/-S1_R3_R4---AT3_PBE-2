@@ -1,0 +1,140 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: S1_R3_R4 - AT3_PBE 2
+meta:
+  id: wrk_3e0f83159567481190570b86f217b699
+  created: 1775578173103
+  modified: 1775578173103
+  description: ""
+collection:
+  - url: localhost:8000/clientes
+    name: Criar Cliente
+    meta:
+      id: req_b84620e486784099a264ea7d03c01584
+      created: 1775578178081
+      modified: 1776172565969
+      isPrivate: false
+      description: ""
+      sortKey: -1775578178081
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"nome":"Mark",
+        	"cpf":"12345678910",
+        	"telefone":"19997773030",
+        	"cep":"69900013",
+        	"numero":"42",
+        	"complemento":"Jurassc Park"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.4.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:8000/clientes/3
+    name: Deletar Cliente
+    meta:
+      id: req_0cfd6ab31449458bab2d7ddfa64d7550
+      created: 1775586080818
+      modified: 1776172728365
+      isPrivate: false
+      description: ""
+      sortKey: -1775586080818
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:8000/clientes/1
+    name: Editar Cliente
+    meta:
+      id: req_cd293278786c4804b6b1987ef72dd0cf
+      created: 1775586102166
+      modified: 1776173024557
+      isPrivate: false
+      description: ""
+      sortKey: -1775586102166
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"nome":"vinicius paes",
+        	"cpf":"49196720808",
+        	"telefone":"19988653187",
+        	"cep":"13175601",
+        	"numero":"99",
+        	"complemento":"n sei"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:8000/clientes
+    name: Listar Clientes
+    meta:
+      id: req_3ddd63297d6548759c0e6e0d6f7cd69a
+      created: 1775586183183
+      modified: 1775586813986
+      isPrivate: false
+      description: ""
+      sortKey: -1775586183183
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_134ab09c554e8c904df65a3bb9565ca625b1a701
+    created: 1775578173111
+    modified: 1775578173111
+environments:
+  name: Base Environment
+  meta:
+    id: env_134ab09c554e8c904df65a3bb9565ca625b1a701
+    created: 1775578173107
+    modified: 1775578173107
+    isPrivate: false

@@ -4,5 +4,8 @@ import clienteController from "../controllers/clienteController.js";
 const clienteRoutes = Router();
 
 clienteRoutes.post('/', clienteController.criar);
+clienteRoutes.put('/:id', clienteController.atualizar);
+clienteRoutes.delete('/:id', clienteController.deletar);
+clienteRoutes.get('/', clienteController.listar);
 
-export default clienteRoutes
+export default clienteRoutes;
